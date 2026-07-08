@@ -1,0 +1,95 @@
+{
+    "accelerators": [],
+    "algorithm_type": "on_board_training",
+    "commit": "bb711f5",
+    "compilation_date": "2026-01-30T10:53:38.102458",
+    "compilation_flags": {
+        "float_abi": "soft",
+        "fshort_enums": false,
+        "short_wchar": false
+    },
+    "compilation_str": "{'compilation_dict':{'request_type':'library','api':{'env':'PROD','version':'v3'},'version':{'web_api':{'env':'PROD','version':'v3'},'local_api':{'version':'2025.04.04.1','platform':'win64'},'studio':'5.0.2'},'compilation_flags':{},'mcu':'cortex-m4_st_stm32l4_b-l4s5i-iot01a','sensor':'acc','request_origin':'manual','algorithm_type':'on_board_training','lib_version':'v2_bb711f5','info':{'progression':{'evals_done':524,'optimization_progress':0.00262,'elapsed_time':508,'cpu_info':{'cpu_nb_cores':8,'cpu_nb_cores_for_optimization':6},'state':'paused'},'max_ram':640000,'max_flash':2048000,'optimization_global_id':'11bb8e2f35ad069c999221accc954bc8','version':{'local_api':'2025.04.04.1','studio':'5.0.2'},'creation_date':'2026-01-30T10:41:27+00:00'},'class_names':'nominal,anomaly','results':[{'result_id':42,'combination':[4,0,0,[10,11,9,7,14,15,16,17,2,3,0,1,8,24,19,20,25,21,4,18,12,13,22,6,5,23,26],27,0,5,256,7,1,1,3,67,0.0,0.0,1000000.0,3.89,0,0,0,0.64,0],'model':7,'performance':{'performance':{'score':0.9984,'precision':1.0,'precision_confidence_interval':[0.998,1.0]},'memory_usage':{'estimated_ram':2500,'estimated_flash':4052,'estimated_flash_knowledge':1252}},'learning_min_lines':20,'knowledge_dat':'eNrtlOtPk3cYhl8IiFZXJPuActCFyoDhAU2GIr_noYJSnUOL1ilDAh7KQtghEjFsyFazIOMgEUgadAYLhaErWzpAgfZ9npE2tQIqAXFTPIDrTDQmLGwBOTgcyT75JyzZlVzJnfvznVuSxhIlSVLPu2WnCclq8ZfdDhCrTC3CMzxgU-b6kbd5DX11JpRm5sLlH8e9hDMwVizbEyeOdSfzs5adHHNVxxUhe9ih1vBU7iaW-uJ449w27nyRwoMjOv7i5S6u26vh7HYtfmJPw4VyBuaFHcbLNTp8xdtR0apBwxMtXtGn46NFGWhzZ2Bx8Qco_c9_iga9EvI3HOTpUjeHGOP4o-xLMPmDAxPdJox_USpe9l_k5rBbPGLz416vO7C0qgnGu63wuKMVpjbEUN7iSfo8ajtHP6yhlXUIrd8rMBssMJHyXHapQnnN7wGkUJbQ4-v1VKQpFStSemF90kaMKOiAsM5aOfYXD5X1mCn7twYxGz0LsQUO7DqQhHunzdQ2ZObiumo-FS1TvtiBf2vLMVh_FgOMHWRwHuJAh4t1aUE8dm0d6QudsETnjYPpPeLL5nKK0m7md20zZNQmk59XH3ydawVlmRYW9Kvw5NBaGCpJpVn1KL3zZwi9IR2BrupF-OCoD649lw9G1T5KfV5Oh06UkL6ykZXaJvys7iqfdB3GnIBQUk0JPrg1ARuPXmZLpBP7q26yR7EfY89WU3i6RWxuC4W0mEraZQyCFnWF3HLgTUictdHwH0rbx4MmEPe2Udu1O6JQdVv4hB2TDTc2xa_WnCG3tQ-8pV66tPobUTnWKSY8A_budn8w5H1KPw8-hbKmHmp070NnRhW9-msFn8hkDLp3kVNnfsXAcBc3l5lh5H6DfHf3d_R27Xl8lNPFFW47RP2ko9HpdnuXVUE-hUup_nQwfJu0mIa5Fz602OWIvBl75sNT8u4-X6qHAZC8H1BmVjUkL4yHwmXvUWROD7wf94zOKTvBZQrmC34EtZ4CMVnURguadFtWFs1F6IJ8IyeyaiIuvOWfEBDlmzC-9ZZYPp4lJGl0_qfU8xqS5k14fX0m9WvdquM7_g2nE_8BzRh5MA=='}],'data':{'nb_cols':768,'nb_lines':[[{'file_type':'nominal','nb_lines':496},{'file_type':'anomaly','nb_lines':498}]]},'only_emulators':true,'lock_type':100},'sign':88267,'license_key':'***'}",
+    "compile_emulators": true,
+    "compile_library": false,
+    "data": {
+        "nb_cols": 768,
+        "nb_lines": [
+            [
+                {
+                    "file_type": "nominal",
+                    "nb_lines": 496
+                },
+                {
+                    "file_type": "anomaly",
+                    "nb_lines": 498
+                }
+            ]
+        ]
+    },
+    "learning_min_lines": 20,
+    "lib_limited": false,
+    "library_id": "697c8db2f10ae058d4db2c96",
+    "library_md5sum": null,
+    "mcu": "cortex-m4_st_stm32l4_b-l4s5i-iot01a",
+    "mcu_cpn": "B-L4S5I-IOT01A",
+    "mcu_display_name": "B-L4S5I-IOT01A - STMicroelectronics",
+    "mcu_family": "STM32L4+ Series",
+    "mcu_group": "demo",
+    "mcu_type": "cortex-m4",
+    "mcu_vendor": "STMicroelectronics",
+    "optimization_info": {
+        "creation_date": "2026-01-30T10:41:27+00:00",
+        "max_flash": 2048000,
+        "max_ram": 640000,
+        "optimization_global_id": "11bb8e2f35ad069c999221accc954bc8",
+        "progression": {
+            "cpu_info": {
+                "cpu_nb_cores": 8,
+                "cpu_nb_cores_for_optimization": 6
+            },
+            "elapsed_time": 508,
+            "evals_done": 524,
+            "optimization_progress": 0.00262,
+            "state": "paused"
+        },
+        "version": {
+            "local_api": "2025.04.04.1",
+            "studio": "5.0.2"
+        }
+    },
+    "performance": {
+        "memory_usage": {
+            "estimated_flash": 4052,
+            "estimated_flash_knowledge": 1252,
+            "estimated_ram": 2500
+        },
+        "performance": {
+            "precision": 1.0,
+            "precision_confidence_interval": [
+                0.998,
+                1.0
+            ],
+            "score": 0.9984
+        }
+    },
+    "request_type": "library",
+    "sensor": "acc",
+    "studio_info": {
+        "local_api": {
+            "platform": "win64",
+            "version": "2025.04.04.1"
+        },
+        "studio": "5.0.2",
+        "web_api": {
+            "env": "PROD",
+            "version": "v3"
+        }
+    },
+    "toolchain_version": "arm-none-eabi-gcc (Arm GNU Toolchain 13.2.rel1 (Build arm-13.7)) 13.2.1 20231009",
+    "user_info": {
+        "company": "Ksrm",
+        "email": "vidyareddybommu6@gmail.com",
+        "first_name": "Vidya Warshini",
+        "last_name": "Bommu"
+    }
+}
