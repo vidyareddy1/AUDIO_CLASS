@@ -5619,3 +5619,11 @@
 2026-07-08 11:12:38,037         proxy     INFO   Using saved proxy settings.
 2026-07-08 11:12:38,040         proxy     INFO   Connecting with settings: proxy {}, SSL verify: True, Trust env: True
 2026-07-08 11:12:40,176         proxy     INFO   Connection successful to https://api.nanoedgeaistudio.net/neai/v3
+2026-07-08 11:12:40,176         proxy     INFO   Connection to Compilation API tested successfully
+2026-07-08 11:26:19,641         proxy     INFO   Using saved proxy settings.
+2026-07-08 11:26:19,641         proxy     INFO   Connecting with settings: proxy {}, SSL verify: True, Trust env: True
+2026-07-08 11:26:20,888         proxy     INFO   Connection successful to https://api.nanoedgeaistudio.net/neai/v3
+2026-07-08 11:26:20,888         proxy     INFO   Connection to Compilation API tested successfully
+2026-07-08 11:38:15,756         proxy     INFO   Using saved proxy settings.
+2026-07-08 11:38:15,756         proxy     INFO   Connecting with settings: proxy {}, SSL verify: True, Trust env: True
+2026-07-08 11:38:17,294         proxy     INFO   Connection successful to https://api.nanoedgeaistudio.net/neai/v3
