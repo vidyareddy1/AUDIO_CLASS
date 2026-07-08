@@ -5627,3 +5627,15 @@
 2026-07-08 11:38:15,756         proxy     INFO   Using saved proxy settings.
 2026-07-08 11:38:15,756         proxy     INFO   Connecting with settings: proxy {}, SSL verify: True, Trust env: True
 2026-07-08 11:38:17,294         proxy     INFO   Connection successful to https://api.nanoedgeaistudio.net/neai/v3
+2026-07-08 11:38:17,294         proxy     INFO   Connection to Compilation API tested successfully
+2026-07-08 11:43:56,718    api_routes  WARNING   API has received call to shutdown
+2026-07-08 11:43:56,718    api_routes  WARNING   Stopping worker
+2026-07-08 11:43:56,727    api_routes     INFO   Waiting for optimizer process to finish
+2026-07-08 11:43:56,754     optimizer     INFO   Receive event to exit
+2026-07-08 11:43:56,770     optimizer     INFO   Bayesian worker stopped
+2026-07-08 11:43:56,770     optimizer     INFO   Optimization worker stopped
+2026-07-08 11:43:58,053    api_routes     INFO   Optimizer process has finished
+2026-07-08 11:43:58,053    api_routes  WARNING   Worker stopped
+2026-07-08 11:43:58,053    api_routes  WARNING   Cleaning tmp dir
+2026-07-08 11:43:58,069    api_routes  WARNING   Stopping db engines
+2026-07-08 11:43:58,086    api_routes  WARNING   Stopping logger
